@@ -1,8 +1,8 @@
 Welcome to the embertestapp wiki!
 
-#Testing Markup
+# Testing Markup
 
-####1. This is a point
+#### 1. This is a point
 
 How does it look?
 
